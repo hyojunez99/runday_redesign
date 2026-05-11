@@ -1,0 +1,64 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.crew-challenge {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .challenge-list {
+    overflow-x: auto;
+
+    @include flex-layout(row, flex-start, stretch, 14px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .challenge-card {
+    min-width: 170px;
+
+    background: rgba(108, 92, 231, 0.08);
+
+    @include flex-layout(column, flex-start, flex-start, 12px);
+
+    &.blue {
+      background: rgba(91, 163, 247, 0.12);
+    }
+
+    h4 {
+      @include font-title-2;
+      color: var(--color-text);
+      line-height: 1.5;
+    }
+
+    p {
+      @include font-body;
+      color: var(--color-sub-text);
+    }
+
+    .progress-wrap {
+      width: 100%;
+
+      @include flex-layout(column, flex-start, stretch, 8px);
+
+      .progress-text {
+        @include flex-layout(row, space-between, center);
+
+        span,
+        strong {
+          @include font-caption;
+        }
+
+        strong {
+          color: var(--color-text);
+        }
+      }
+    }
+
+    .people {
+      @include font-caption;
+      color: var(--color-sub-text);
+    }
+  }
+}

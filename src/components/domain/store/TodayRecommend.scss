@@ -1,0 +1,98 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.today-recommend {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .section-header {
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+      cursor: pointer;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .product-list {
+    overflow-x: auto;
+
+    padding-bottom: 4px;
+
+    @include flex-layout(row, flex-start, stretch, 14px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .product-card {
+    position: relative;
+
+    min-width: 180px;
+    flex-shrink: 0;
+
+    @include flex-layout(column, flex-start, flex-start);
+
+    .heart-btn {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      z-index: 2;
+
+      svg {
+        font-size: 22px;
+        color: var(--color-sub-text);
+      }
+    }
+
+    img {
+      width: 100%;
+      height: 160px;
+      object-fit: contain;
+    }
+
+    .content {
+      width: 100%;
+      margin-top: 12px;
+
+      @include flex-layout(column, flex-start, flex-start, 8px);
+
+      h4 {
+        @include font-body;
+        color: var(--color-text);
+        font-weight: 600;
+      }
+
+      p {
+        @include font-caption;
+        color: var(--color-sub-text);
+        line-height: 1.4;
+      }
+
+      strong {
+        @include font-title-2;
+        color: var(--color-text);
+      }
+
+      span {
+        @include font-caption;
+        color: var(--color-sub-text);
+      }
+    }
+  }
+}

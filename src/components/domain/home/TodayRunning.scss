@@ -1,0 +1,71 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.today-running {
+  padding: 20px;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  color: var(--color-white);
+
+  @include flex-layout(column, flex-start, stretch, 16px);
+
+  .today-info {
+    @include flex-layout(row, space-between, center, 12px);
+
+    .left {
+      @include flex-layout(column, flex-start, flex-start, 10px);
+
+      p {
+        @include font-body;
+        color: var(--color-white);
+        opacity: 0.8;
+      }
+
+      h1 {
+        @include font-display;
+        color: var(--color-white);
+      }
+
+      .today-record {
+        @include flex-layout(row, flex-start, center, 16px);
+
+        .info {
+          @include flex-layout(column, flex-start, flex-start, 2px);
+
+          span {
+            @include font-body;
+            color: var(--color-white);
+          }
+
+          .type {
+            @include font-caption;
+            color: var(--color-white);
+            opacity: 0.7;
+          }
+        }
+      }
+    }
+
+    img {
+      width: 80px;
+      height: 80px;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+  }
+
+  .action {
+    margin-top: 4px;
+
+    button {
+      width: 100%;
+    }
+  }
+}

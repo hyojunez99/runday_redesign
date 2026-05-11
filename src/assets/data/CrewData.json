@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "name": "RunDay",
+    "type": "공식",
+    "desc": "모두가 함께 성장하는 러닝 크루",
+    "location": "모든지역",
+    "members": "11,793명",
+    "banner": "crew-banner-1.png",
+    "logo": "crew-logo-1.png"
+  },
+  {
+    "id": 2,
+    "name": "5K 러너스",
+    "type": "추천",
+    "desc": "초보 러너들을 위한 크루",
+    "location": "서울",
+    "members": "5,120명",
+    "banner": "crew-banner-2.png",
+    "logo": "crew-logo-2.png"
+  }
+]

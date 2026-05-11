@@ -1,0 +1,37 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.today-status {
+  padding: 20px;
+  border-radius: 20px;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  color: var(--color-white);
+
+  .text {
+    @include flex-layout(column, flex-start, flex-start, 8px);
+
+    p {
+      @include font-body;
+      color: var(--color-white);
+      opacity: 0.8;
+    }
+
+    h2 {
+      @include font-title-1;
+      color: var(--color-white);
+    }
+
+    span {
+      @include font-body;
+      color: var(--color-white);
+      opacity: 0.9;
+    }
+  }
+}

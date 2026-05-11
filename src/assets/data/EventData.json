@@ -1,0 +1,25 @@
+[
+  {
+    "id": 1,
+    "type": "이벤트",
+    "img": "event-1-img.png",
+    "title": "4월의 런데이",
+    "sub-title": "슬~슬 움직여볼까요?"
+  },
+
+  {
+    "id": 2,
+    "type": "광고",
+    "img": "event-2-img.png",
+    "title": "심으뜸 PICK",
+    "sub-title": "바디로션 7일 케어"
+  },
+
+  {
+    "id": 3,
+    "type": "광고",
+    "img": "event-3-img.png",
+    "title": "작심세번",
+    "sub-title": "런데이 선크림"
+  }
+]

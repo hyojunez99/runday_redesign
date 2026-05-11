@@ -1,0 +1,116 @@
+// --- Color System ---
+
+// Brand
+$color-primary: #6c5ce7;
+$color-secondary: #a29bfe;
+
+// Light Mode
+$color-background: #f6f7fb;
+$color-surface: #ffffff;
+
+$color-text: #1c1c1e;
+$color-sub-text: #71717a;
+
+$color-border: #e6e6ed;
+
+// Semantic
+$color-success: #22c55e;
+$color-warning: #f59e0b;
+$color-error: #ef4444;
+$color-info: #3b82f6;
+
+// Neutral
+$color-white: #ffffff;
+$color-black: #111111;
+
+// --- Light Theme ---
+
+:root {
+  // Brand
+  --color-primary: #{$color-primary};
+  --color-secondary: #{$color-secondary};
+
+  // Background
+  --color-bg: #{$color-background};
+  --color-surface: #{$color-surface};
+
+  // Text
+  --color-text: #{$color-text};
+  --color-sub-text: #{$color-sub-text};
+
+  // Border
+  --color-border: #{$color-border};
+
+  // Semantic
+  --color-success: #{$color-success};
+  --color-warning: #{$color-warning};
+  --color-error: #{$color-error};
+  --color-info: #{$color-info};
+
+  // Neutral
+  --color-white: #{$color-white};
+  --color-black: #{$color-black};
+
+  // Shadow
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.05);
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.04);
+
+  // Overlay
+  --overlay-dark: rgba(0, 0, 0, 0.35);
+
+  // Gradient
+  --gradient-primary: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  // Badge
+  --badge-hot: #ff5a5a;
+  --badge-new: #5b8cff;
+
+  // Rating
+  --rating-star: #ffb800;
+}
+
+// --- Dark Theme ---
+
+[data-theme="dark"] {
+  // Background
+  --color-bg: #121212;
+  --color-surface: #1e1e1e;
+
+  // Text
+  --color-text: #f6f7fb;
+  --color-sub-text: #a1a1aa;
+
+  // Border
+  --color-border: #2d2d2d;
+
+  // Semantic
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-info: #60a5fa;
+
+  // Neutral
+  --color-white: #ffffff;
+  --color-black: #0a0a0a;
+
+  // Shadow
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --shadow-soft: 0 4px 12px rgba(0, 0, 0, 0.2);
+
+  // Overlay
+  --overlay-dark: rgba(0, 0, 0, 0.5);
+
+  // Gradient
+  --gradient-primary: linear-gradient(135deg, #7c6cff, #9d8dff);
+
+  // Badge
+  --badge-hot: #ff6b6b;
+  --badge-new: #6ea8ff;
+
+  // Rating
+  --rating-star: #ffc83d;
+}

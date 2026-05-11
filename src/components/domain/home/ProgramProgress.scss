@@ -1,0 +1,25 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.program {
+  @include flex-layout(column, flex-start, stretch, 10px);
+  .program-txt {
+    @include flex-layout(column, flex-start, stretch, 10px);
+
+    p {
+      @include font-caption;
+      color: var(--color-sub-text);
+    }
+
+    h3 {
+      @include font-title-2;
+      color: var(--color-text);
+    }
+
+    span {
+      @include font-body;
+      color: var(--color-sub-text);
+    }
+  }
+}

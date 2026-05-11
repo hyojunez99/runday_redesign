@@ -1,0 +1,64 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.crew-feed {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .feed-list {
+    overflow-x: auto;
+
+    @include flex-layout(row, flex-start, stretch, 14px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .feed-card {
+    min-width: 320px;
+
+    @include flex-layout(column, flex-start, stretch, 16px);
+
+    .top {
+      @include flex-layout(row, space-between, flex-start, 14px);
+
+      .profile {
+        @include flex-layout(row, flex-start, flex-start, 12px);
+
+        img {
+          width: 48px;
+          height: 48px;
+          border-radius: 50%;
+          object-fit: cover;
+        }
+
+        h4 {
+          margin-bottom: 4px;
+
+          @include font-body;
+          font-weight: 700;
+          color: var(--color-text);
+        }
+
+        p {
+          @include font-caption;
+          color: var(--color-sub-text);
+        }
+      }
+
+      .feed-image {
+        width: 128px;
+        height: 96px;
+        border-radius: 16px;
+        object-fit: cover;
+      }
+    }
+
+    .feed-text {
+      @include font-body;
+      color: var(--color-text);
+      line-height: 1.7;
+    }
+  }
+}

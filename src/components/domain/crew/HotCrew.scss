@@ -1,0 +1,61 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.hot-crew-section {
+  @include flex-layout(column, flex-start, stretch, 16px);
+
+  .section-header {
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .hot-crew-card {
+    background: rgba(108, 92, 231, 0.05);
+
+    @include flex-layout(row, flex-start, center, 14px);
+
+    .icon-wrap {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+
+      background: rgba(108, 92, 231, 0.12);
+
+      @include flex-layout;
+
+      svg {
+        font-size: 24px;
+        color: var(--color-primary);
+      }
+    }
+
+    .content {
+      @include flex-layout(column, center, flex-start, 4px);
+
+      h4 {
+        @include font-body;
+        font-weight: 700;
+        color: var(--color-text);
+      }
+
+      p {
+        @include font-caption;
+        color: var(--color-sub-text);
+      }
+    }
+  }
+}

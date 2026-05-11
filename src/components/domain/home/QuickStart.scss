@@ -1,0 +1,29 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.quick-start {
+  @include flex-layout(row, space-between, center, 10px);
+
+  button {
+    @include flex-layout(column, center, center, 6px);
+    text-align: center;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    &.run svg {
+      color: var(--color-primary);
+    }
+
+    &.walk svg {
+      color: var(--color-success);
+    }
+
+    &.program svg {
+      color: var(--color-info);
+    }
+  }
+}

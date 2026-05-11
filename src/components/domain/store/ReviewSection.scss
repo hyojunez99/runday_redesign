@@ -1,0 +1,94 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.review-section {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .section-header {
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .review-list {
+    @include flex-layout(row, flex-start, stretch, 14px);
+
+    overflow-x: auto;
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .review-card {
+    min-width: 260px;
+
+    @include flex-layout(column, flex-start, flex-start, 18px);
+
+    .review-top {
+      width: 100%;
+
+      .user {
+        @include flex-layout(row, flex-start, center, 10px);
+
+        img {
+          width: 42px;
+          height: 42px;
+
+          border-radius: 50%;
+          object-fit: cover;
+        }
+
+        strong {
+          @include font-body;
+          color: var(--color-text);
+        }
+      }
+    }
+
+    .review-product {
+      width: 100%;
+
+      @include flex-layout(row, flex-start, center, 12px);
+
+      img {
+        width: 64px;
+        height: 64px;
+        object-fit: contain;
+      }
+
+      .info {
+        @include flex-layout(column, flex-start, flex-start, 6px);
+
+        h4 {
+          @include font-body;
+          color: var(--color-text);
+        }
+
+        span {
+          @include font-caption;
+          color: var(--color-sub-text);
+        }
+      }
+    }
+
+    p {
+      @include font-body;
+      color: var(--color-text);
+      line-height: 1.5;
+    }
+  }
+}

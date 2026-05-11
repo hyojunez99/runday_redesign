@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "type": "HOT",
+    "category": "거리",
+    "level": "초급",
+    "title": "30일 아침 러닝 챌린지",
+    "date": "2026.04.10 ~ 2026.05.09",
+    "people": "7,842명",
+    "image": "challenge-1.png"
+  },
+
+  {
+    "id": 2,
+    "type": "NEW",
+    "category": "시간",
+    "level": "중급",
+    "title": "10km 완주 챌린지",
+    "date": "2026.04.15 ~ 2026.06.15",
+    "people": "5,912명",
+    "image": "challenge-2.png"
+  },
+
+  {
+    "id": 3,
+    "type": "",
+    "category": "걷기",
+    "level": "하드",
+    "title": "100km 도전 챌린지",
+    "date": "2026.04.01 ~ 2026.04.30",
+    "people": "3,202명",
+    "image": "challenge-3.png"
+  }
+]

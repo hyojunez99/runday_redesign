@@ -1,0 +1,48 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.membership-banner {
+  position: relative;
+
+  overflow: hidden;
+  border-radius: 24px;
+
+  min-height: 140px;
+  padding: 24px;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  @include flex-layout(row, space-between, center);
+
+  .banner-content {
+    position: relative;
+    z-index: 2;
+
+    @include flex-layout(column, flex-start, flex-start, 12px);
+
+    span {
+      @include font-body;
+      color: var(--color-white);
+      opacity: 0.9;
+    }
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-white);
+    }
+  }
+
+  img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+
+    width: 130px;
+    object-fit: contain;
+  }
+}

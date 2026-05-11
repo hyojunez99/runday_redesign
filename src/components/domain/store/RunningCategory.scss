@@ -1,0 +1,48 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.running-category {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .section-header {
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+  }
+
+  .category-list {
+    overflow-x: auto;
+
+    @include flex-layout(row, flex-start, center, 12px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .category-item {
+    min-width: 88px;
+    height: 88px;
+
+    border-radius: 22px;
+    border: none;
+
+    background: var(--color-surface);
+
+    cursor: pointer;
+
+    @include flex-layout(column, center, center, 10px);
+
+    svg {
+      font-size: 22px;
+      color: var(--color-primary);
+    }
+
+    span {
+      @include font-caption;
+      color: var(--color-text);
+    }
+  }
+}

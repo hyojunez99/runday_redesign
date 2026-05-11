@@ -1,0 +1,123 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.monthly-summary {
+  padding: 24px;
+  border-radius: 28px;
+
+  background: linear-gradient(
+    135deg,
+    var(--color-primary),
+    var(--color-secondary)
+  );
+
+  color: var(--color-white);
+
+  box-shadow: 0 20px 40px rgba(108, 92, 231, 0.24);
+
+  @include flex-layout(column, flex-start, stretch, 24px);
+
+  .summary-top {
+    @include flex-layout(row, space-between, flex-start, 20px);
+
+    .month-info {
+      @include flex-layout(column, flex-start, flex-start, 8px);
+
+      .label {
+        @include font-caption;
+
+        opacity: 0.8;
+      }
+
+      h1 {
+        @include font-display;
+
+        line-height: 1;
+        color: var(--color-white);
+      }
+
+      p {
+        @include font-body;
+
+        opacity: 0.9;
+      }
+    }
+
+    .goal-badge {
+      min-width: 82px;
+      padding: 14px 12px;
+
+      border-radius: 20px;
+
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(12px);
+
+      @include flex-layout(column, center, center, 4px);
+
+      span {
+        @include font-small;
+
+        opacity: 0.8;
+      }
+
+      strong {
+        @include font-title-1;
+
+        color: var(--color-white);
+      }
+    }
+  }
+
+  .summary-stats {
+    @include flex-layout(row, space-between, center, 12px);
+
+    .stat-item {
+      flex: 1;
+
+      padding: 16px 12px;
+
+      border-radius: 20px;
+
+      background: rgba(255, 255, 255, 0.1);
+
+      backdrop-filter: blur(10px);
+
+      @include flex-layout(column, center, center, 10px);
+
+      .icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+
+        background: rgba(255, 255, 255, 0.14);
+
+        @include flex-layout;
+
+        svg {
+          font-size: 20px;
+          color: var(--color-white);
+        }
+      }
+
+      .content {
+        text-align: center;
+
+        @include flex-layout(column, center, center, 4px);
+
+        span {
+          @include font-small;
+
+          opacity: 0.8;
+        }
+
+        strong {
+          @include font-body;
+
+          font-weight: 700;
+          color: var(--color-white);
+        }
+      }
+    }
+  }
+}

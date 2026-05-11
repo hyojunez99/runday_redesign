@@ -1,0 +1,26 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.period-tabs {
+  @include flex-layout(row, space-between, center);
+
+  background: var(--color-surface);
+  border-radius: 999px;
+  padding: 4px;
+
+  button {
+    flex: 1;
+    border: none;
+    background: transparent;
+    border-radius: 999px;
+    padding: 8px 0;
+
+    @include font-body;
+
+    &.active {
+      background: var(--color-primary);
+      color: var(--color-white);
+    }
+  }
+}

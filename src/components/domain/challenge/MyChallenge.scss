@@ -1,0 +1,107 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.my-challenge-section {
+  .section-header {
+    margin-bottom: 16px;
+
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-2;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+}
+
+.my-challenge-card {
+  @include flex-layout(column, flex-start, stretch, 24px);
+
+  .challenge-top {
+    @include flex-layout(row, flex-start, center, 16px);
+
+    .badge {
+      width: 64px;
+      height: 64px;
+
+      border-radius: 50%;
+
+      background: var(--color-primary);
+
+      @include flex-layout;
+
+      @include font-title-1;
+
+      color: var(--color-white);
+
+      flex-shrink: 0;
+    }
+
+    .content {
+      flex: 1;
+
+      @include flex-layout(column, flex-start, flex-start, 8px);
+
+      .title-wrap {
+        @include flex-layout(row, flex-start, center, 8px);
+
+        h4 {
+          @include font-title-2;
+          color: var(--color-text);
+        }
+      }
+
+      p {
+        @include font-caption;
+        color: var(--color-sub-text);
+      }
+    }
+  }
+
+  .progress-wrap {
+    @include flex-layout(row, space-between, center, 12px);
+
+    span {
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .challenge-stats {
+    padding-top: 20px;
+
+    border-top: 1px solid var(--color-border);
+
+    @include flex-layout(row, space-between, center);
+
+    div {
+      @include flex-layout(column, center, center, 6px);
+
+      text-align: center;
+
+      strong {
+        @include font-body;
+
+        font-weight: 700;
+        color: var(--color-text);
+      }
+
+      span {
+        @include font-caption;
+
+        color: var(--color-sub-text);
+      }
+    }
+  }
+}

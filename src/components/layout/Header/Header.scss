@@ -1,0 +1,73 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+
+  height: 56px;
+  padding: 0 16px;
+
+  background: var(--color-bg);
+  border-bottom: 1px solid var(--color-border);
+
+  @include flex-layout(row, space-between, center);
+
+  position: relative;
+
+  &-left,
+  &-right {
+    @include flex-layout;
+    min-width: 40px;
+    z-index: 1;
+  }
+
+  .header-logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 24px;
+    object-fit: contain;
+  }
+
+  .icon-btn {
+    width: 36px;
+    height: 36px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+
+    @include flex-layout;
+
+    svg {
+      font-size: 20px;
+      color: var(--color-text);
+    }
+
+    &:active {
+      transform: scale(0.9);
+    }
+  }
+
+  .profile-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    &:active {
+      transform: scale(0.9);
+    }
+  }
+}

@@ -1,0 +1,25 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.weekly {
+  @include flex-layout(row, space-between, center, 10px);
+
+  .item {
+    flex: 1;
+
+    @include flex-layout(column, center, center, 6px);
+
+    text-align: center;
+
+    h3 {
+      @include font-title-2;
+      color: var(--color-text);
+    }
+
+    p {
+      @include font-caption;
+      color: var(--color-sub-text);
+    }
+  }
+}

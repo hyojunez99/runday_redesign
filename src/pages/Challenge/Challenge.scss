@@ -1,0 +1,11 @@
+@use "../../assets/scss/variables" as *;
+@use "../../assets/scss/mixin" as *;
+@use "../../assets/scss/font" as *;
+
+.challenge-page {
+  padding: 20px 16px 120px;
+
+  background: var(--color-bg);
+
+  @include flex-layout(column, flex-start, stretch, 32px);
+}

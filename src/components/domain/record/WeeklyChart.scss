@@ -1,0 +1,120 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.weekly-section {
+  margin-top: 32px;
+
+  .section-header {
+    margin-bottom: 16px;
+
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+      cursor: pointer;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+}
+
+.weekly-chart {
+  @include flex-layout(column, flex-start, stretch, 28px);
+
+  .chart-header {
+    @include flex-layout(row, space-between, center);
+
+    .left {
+      @include flex-layout(column, center, flex-start, 4px);
+
+      h4 {
+        @include font-title-1;
+        color: var(--color-text);
+      }
+
+      p {
+        @include font-caption;
+        color: var(--color-sub-text);
+      }
+    }
+
+    .right {
+      text-align: right;
+
+      @include flex-layout(column, center, flex-end, 4px);
+
+      span {
+        @include font-small;
+        color: var(--color-sub-text);
+      }
+
+      strong {
+        @include font-title-2;
+        color: var(--color-primary);
+      }
+    }
+  }
+
+  .chart-area {
+    height: 180px;
+
+    @include flex-layout(row, space-between, flex-end, 14px);
+
+    .bar-item {
+      flex: 1;
+
+      @include flex-layout(column, flex-end, center, 10px);
+
+      .value {
+        @include font-small;
+
+        color: var(--color-sub-text);
+      }
+
+      .bar-wrap {
+        width: 26px;
+        height: 120px;
+
+        border-radius: 999px;
+
+        background: rgba(108, 92, 231, 0.08);
+
+        overflow: hidden;
+
+        @include flex-layout(column, flex-end, center);
+      }
+
+      .bar {
+        width: 100%;
+        border-radius: 999px;
+
+        background: linear-gradient(
+          180deg,
+          var(--color-secondary),
+          var(--color-primary)
+        );
+
+        transition: all 0.3s ease;
+
+        &.active {
+          box-shadow: 0 10px 20px rgba(108, 92, 231, 0.24);
+        }
+      }
+
+      .day {
+        @include font-caption;
+
+        color: var(--color-sub-text);
+      }
+    }
+  }
+}

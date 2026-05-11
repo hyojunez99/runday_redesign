@@ -1,0 +1,44 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.coupon-banner {
+  padding: 20px;
+  border-radius: 24px;
+  background: var(--color-border);
+  @include flex-layout(row, space-between, center, 16px);
+
+  .left {
+    @include flex-layout(row, flex-start, center, 14px);
+
+    svg {
+      font-size: 34px;
+      color: var(--color-primary);
+    }
+
+    h4 {
+      @include font-body;
+      color: var(--color-text);
+    }
+
+    p {
+      margin-top: 4px;
+
+      @include font-caption;
+      color: var(--color-sub-text);
+    }
+  }
+
+  button {
+    min-width: 56px;
+    height: 34px;
+
+    border: none;
+    border-radius: 999px;
+
+    background: var(--color-white);
+    color: var(--color-primary);
+
+    @include font-caption;
+  }
+}

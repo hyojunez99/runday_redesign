@@ -1,0 +1,29 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.popular-section {
+  .section-header {
+    margin-bottom: 16px;
+
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-2;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .challenge-list {
+    @include flex-layout(column, flex-start, stretch, 20px);
+  }
+}

@@ -1,0 +1,63 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.empty-crew-section {
+  @include flex-layout(column, flex-start, stretch, 16px);
+
+  .section-header {
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .empty-crew-card {
+    border: 2px dashed var(--color-border);
+    background: transparent;
+
+    @include flex-layout(row, flex-start, center, 16px);
+
+    .icon-wrap {
+      width: 56px;
+      height: 56px;
+      border-radius: 50%;
+
+      background: rgba(108, 92, 231, 0.08);
+
+      @include flex-layout;
+
+      svg {
+        font-size: 26px;
+        color: var(--color-secondary);
+      }
+    }
+
+    .content {
+      h4 {
+        margin-bottom: 8px;
+
+        @include font-body;
+        font-weight: 700;
+        color: var(--color-text);
+      }
+
+      p {
+        @include font-caption;
+        color: var(--color-sub-text);
+        line-height: 1.6;
+      }
+    }
+  }
+}

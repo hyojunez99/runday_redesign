@@ -1,0 +1,21 @@
+@use "../../assets/scss/variables" as *;
+@use "../../assets/scss/mixin" as *;
+@use "../../assets/scss/font" as *;
+
+.home {
+  padding: 16px;
+  padding-bottom: 100px;
+
+  @include flex-layout(column, flex-start, stretch, 20px);
+
+  background: var(--color-bg);
+
+  .section {
+    @include flex-layout(column, flex-start, stretch, 12px);
+
+    &-title {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+  }
+}

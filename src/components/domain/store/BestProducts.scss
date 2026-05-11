@@ -1,0 +1,93 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.best-products {
+  @include flex-layout(column, flex-start, stretch, 18px);
+
+  .section-header {
+    @include flex-layout(row, space-between, center);
+
+    h3 {
+      @include font-title-1;
+      color: var(--color-text);
+    }
+
+    button {
+      border: none;
+      background: transparent;
+
+      @include font-caption;
+
+      color: var(--color-sub-text);
+    }
+  }
+
+  .best-list {
+    overflow-x: auto;
+
+    padding-bottom: 4px;
+
+    @include flex-layout(row, flex-start, stretch, 14px);
+
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+
+  .best-card {
+    position: relative;
+
+    min-width: 140px;
+    padding: 18px;
+
+    border-radius: 24px;
+
+    background: var(--color-surface);
+
+    @include flex-layout(column, flex-start, flex-start, 14px);
+
+    .rank {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+
+      width: 28px;
+      height: 28px;
+
+      border-radius: 50%;
+
+      background: var(--color-primary);
+      color: var(--color-white);
+
+      @include flex-layout;
+
+      @include font-caption;
+    }
+
+    img {
+      width: 100%;
+      height: 110px;
+      object-fit: contain;
+    }
+
+    .content {
+      @include flex-layout(column, flex-start, flex-start, 6px);
+
+      h4 {
+        @include font-body;
+        color: var(--color-text);
+      }
+
+      strong {
+        @include font-title-2;
+        color: var(--color-text);
+      }
+
+      span {
+        @include font-caption;
+        color: var(--color-sub-text);
+      }
+    }
+  }
+}
