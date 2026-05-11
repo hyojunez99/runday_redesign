@@ -8,6 +8,27 @@
   box-sizing: border-box;
 }
 
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  background: #e9ebf1;
+
+  @include flex-layout(row, center, flex-start);
+}
+
+#root {
+  width: 100%;
+  max-width: 768px;
+  min-height: 100vh;
+  background: var(--color-bg);
+}
+
 a {
   text-decoration: none;
   color: inherit;
@@ -26,8 +47,4 @@ input {
 
 html {
   @include font-body;
-}
-
-body {
-  overflow-x: hidden;
 }

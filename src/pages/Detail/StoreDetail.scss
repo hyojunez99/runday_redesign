@@ -73,12 +73,11 @@
     .bottom-btns {
       position: fixed;
       bottom: 88px;
-      left: 0;
-
+      left: 50%;
+      transform: translateX(-50%);
       width: 100%;
-
+      max-width: 768px;
       padding: 0 20px;
-
       @include flex-layout(row, flex-start, center, 12px);
 
       .cart-btn {

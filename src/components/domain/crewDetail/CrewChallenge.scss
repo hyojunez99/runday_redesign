@@ -7,9 +7,7 @@
 
   .challenge-list {
     overflow-x: auto;
-
     @include flex-layout(row, flex-start, stretch, 14px);
-
     &::-webkit-scrollbar {
       display: none;
     }
@@ -17,9 +15,7 @@
 
   .challenge-card {
     min-width: 170px;
-
     background: rgba(108, 92, 231, 0.08);
-
     @include flex-layout(column, flex-start, flex-start, 12px);
 
     &.blue {
@@ -47,6 +43,7 @@
 
         span,
         strong {
+          color: var(--color-text);
           @include font-caption;
         }
 

@@ -1,0 +1,9 @@
+@use "../../../assets/scss/mixin" as *;
+
+.main-layout {
+  min-height: 100vh;
+
+  main {
+    padding-bottom: 120px;
+  }
+}

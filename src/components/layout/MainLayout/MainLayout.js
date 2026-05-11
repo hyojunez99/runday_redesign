@@ -1,18 +1,19 @@
 import { Outlet } from "react-router-dom";
-import Header from "../../layout/Header/Header";
-import BottomNav from "../../layout/BottomNav/BottomNav";
+
+import Header from "../Header/Header";
+import BottomNav from "../BottomNav/BottomNav";
 
 const MainLayout = () => {
   return (
-    <>
-      <Header type="main" />
+    <div className="main-layout">
+      <Header />
 
-      <main >
+      <main>
         <Outlet />
       </main>
 
       <BottomNav />
-    </>
+    </div>
   );
 };
 
