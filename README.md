@@ -1,70 +1,138 @@
-# Getting Started with Create React App
+# Runday APP Redesign
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## 1. 프로젝트 소개
 
-## Available Scripts
+- **설명:**  
+   기존 러닝 앱의 복잡한 사용자 흐름과 단절된 기능 경험을 개선하기 위해 제작한 모바일 러닝 앱 리디자인 프로젝트입니다.
+  기록, 챌린지, 크루, 스토어 기능을 하나의 UX 흐름으로 연결하고, 공통 컴포넌트 시스템과 디자인 시스템을 기반으로 실제 서비스 수준의 구조를 구현했습니다
 
-In the project directory, you can run:
+- **진행 기간:** 2026.05.04 ~ 2026.05.10 (6일)
+- **개발 인원:** 개인 프로젝트
+- **배포 링크:** [Portfolio Main](https://hyojunez99.github.io/runday_redesign/)
+- **GitHub:** [Repository Link](https://github.com/hyojunez99/runday_redesign.git)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## 2. 사용 기술 스택 (Tech Stack)
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Frontend:** JavaScript (ES6+), React.js, SCSS
+- **Data Handling:** Mock JSON
+- **Design Tools:** Figma
+- **Version Control & Tools:** Git, GitHub
 
-### `npm test`
+---
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 3. 기획 및 디자인 (Planning & Design)
 
-### `npm run build`
+- **컨셉:**  
+   “기록하고, 도전하고, 함께 달리는 경험”을 중심으로 러닝 데이터를 단순히 보여주는 것이 아니라 사용자 행동 흐름이 자연스럽게 이어지는 모바일 UX를 목표로 설계했습니다.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- **Tool:** Figma
+- **주요 활동:**
+- 모바일 앱 UX 리디자인
+- 정보 구조 및 사용자 흐름 설계
+- 공통 디자인 시스템 구축
+- 공통 컴포넌트 설계
+- 다크모드 컬러 시스템 구축
+- 반응형 모바일 레이아웃 설계
+- 페이지별 인터랙션 및 상태 흐름 설계
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 4. 디렉토리 구조
 
-### `npm run eject`
+```text
+src
+│
+├── assets                  # 프로젝트에서 사용하는 정적 리소스 관리
+│   ├── data                # JSON 기반 더미 데이터 관리
+│   ├── images              # 이미지 및 썸네일 리소스
+│   └── scss                # 전역 변수, 폰트, 믹스인, 공통 스타일
+│
+├── components              # 재사용 가능한 UI 컴포넌트 모음
+│   │
+│   ├── common              # 프로젝트 전역에서 사용하는 공통 UI 컴포넌트
+│   │   ├── Button          # 버튼 컴포넌트
+│   │   ├── Card            # 카드 UI 컴포넌트
+│   │   ├── Chip            # 상태/태그 표시 컴포넌트
+│   │   └── ProgressBar     # 진행률 표시 컴포넌트
+│   │
+│   ├── domain              # 페이지별 기능 단위 컴포넌트
+│   │   ├── challenge       # 챌린지 페이지 관련 컴포넌트
+│   │   ├── crew            # 크루 페이지 관련 컴포넌트
+│   │   ├── crewDetail      # 크루 상세 페이지 컴포넌트
+│   │   ├── record          # 기록 페이지 컴포넌트
+│   │   ├── store           # 스토어 페이지 컴포넌트
+│   │   └── home            # 홈 페이지 컴포넌트
+│   │
+│   └── layout              # 전체 레이아웃 구조 컴포넌트
+│       ├── BottomNav       # 하단 네비게이션 바
+│       ├── Header          # 상단 헤더
+│       ├── MainLayout      # 메인 페이지 공통 레이아웃
+│       └── SubLayout       # 상세 페이지 공통 레이아웃
+│
+├── pages                   # 라우팅 단위의 페이지 컴포넌트
+│   ├── Challenge           # 챌린지 페이지
+│   ├── Crew                # 크루 페이지
+│   ├── Detail              # 상세 페이지 모음
+│   ├── Home                # 홈 페이지
+│   ├── Record              # 기록 페이지
+│   └── Store               # 스토어 페이지
+│
+└── index.js                # React 앱 진입점 및 Router 설정
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 5. 담당 역할
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- **기획 및 디자인**
+  - 전체 레이아웃, UI/UX 설계, 반응형 구조 설계, 프로젝트 데이터 구조 설계
+- **개발:**
+- React 기반 페이지 컴포넌트 개발
+- 공통 컴포넌트 시스템 구축
+- React Router 기반 상세 페이지 연결
+- JSON 데이터 기반 렌더링 구조 설계
+- 다크모드 CSS Variable 시스템 구축
+- 모바일 가로 슬라이드 인터랙션 구현
+- 필터 / active 상태 기능 구현
+- SCSS 구조 설계 및 공통 믹스인 구축
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 6. 주요 기능
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- 모바일 러닝 앱 UI 구현
+- 기록 페이지 데이터 시각화
+- 챌린지 카테고리 필터 기능
+- 크루 상세 페이지 연결
+- 스토어 상품 상세 페이지 연결
+- 공통 Button / Card / Chip 컴포넌트 시스템
+- 다크모드 지원
+- 모바일 가로 슬라이드 UI
+- 반응형 레이아웃 구조
+- 진행률 ProgressBar UI
+- 탭 및 active 상태 인터랙션
 
-### Code Splitting
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## 7. 트러블 슈팅
 
-### Analyzing the Bundle Size
+- **문제 1:** 공통 Button 스타일과 페이지별 스타일 충돌 문제
+  - **해결:** variant / size 기반 구조로 Button 컴포넌트를 재설계하여 중복 스타일을 제거하고 재사용성을 높였습니다.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+- **문제 2:** JSON 데이터 내부 이미지 경로 처리 문제
+  - **해결:** imageMap 객체를 생성하여 JSON의 파일명과 실제 import 이미지를 매핑하는 방식으로 해결했습니다.
 
-### Making a Progressive Web App
+- **문제 3:** Router 경로 충돌 및 상세페이지 미출력 문제
+  - **해결:** React Router의 중복 import 및 잘못된 path 구조를 수정하고 Outlet 구조를 재정리하여 해결했습니다.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 8. 인사이트 (Insights)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- 공통 컴포넌트 시스템의 중요성을 경험했습니다.
+- 디자인 시스템이 유지보수성과 개발 속도에 큰 영향을 준다는 점을 체감했습니다.
+- 단순 UI 구현이 아닌 사용자 흐름 중심 설계의 중요성을 배웠습니다.
+- 실제 서비스 수준의 구조를 직접 설계하며 React 프로젝트 구조화 역량을 향상시킬 수 있었습니다.
