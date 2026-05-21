@@ -1,0 +1,24 @@
+@use "../../../assets/scss/variables" as *;
+@use "../../../assets/scss/mixin" as *;
+@use "../../../assets/scss/font" as *;
+
+.top-header {
+  position: relative;
+  width: 100%;
+  height: 56px;
+  overflow: hidden;
+  padding: 0.5rem;
+
+  .header-bg-img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+    display: block;
+  }
+
+  @include tablet {
+    height: 76px;
+  }
+}
