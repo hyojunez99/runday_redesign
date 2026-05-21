@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/runday_redesign/static/css/main.44341583.css",
-    "main.js": "/runday_redesign/static/js/main.ee2298cc.js",
+    "main.css": "/runday_redesign/static/css/main.c6e5b668.css",
+    "main.js": "/runday_redesign/static/js/main.3fa4cda3.js",
     "static/media/challenge-banner.png": "/runday_redesign/static/media/challenge-banner.a471ef633ab219e05a12.png",
     "static/media/crew-banner.png": "/runday_redesign/static/media/crew-banner.a471ef633ab219e05a12.png",
     "static/media/crew-detail-bg.png": "/runday_redesign/static/media/crew-detail-bg.39d44619af87787918a4.png",
@@ -18,11 +18,11 @@
     "static/media/product-3.png": "/runday_redesign/static/media/product-3.e281d97e2a64886107bc.png",
     "static/media/membership-banner.png": "/runday_redesign/static/media/membership-banner.5852e1b20af33c24ae7c.png",
     "index.html": "/runday_redesign/index.html",
-    "main.44341583.css.map": "/runday_redesign/static/css/main.44341583.css.map",
-    "main.ee2298cc.js.map": "/runday_redesign/static/js/main.ee2298cc.js.map"
+    "main.c6e5b668.css.map": "/runday_redesign/static/css/main.c6e5b668.css.map",
+    "main.3fa4cda3.js.map": "/runday_redesign/static/js/main.3fa4cda3.js.map"
   },
   "entrypoints": [
-    "static/css/main.44341583.css",
-    "static/js/main.ee2298cc.js"
+    "static/css/main.c6e5b668.css",
+    "static/js/main.3fa4cda3.js"
   ]
 }
